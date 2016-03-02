@@ -14,7 +14,7 @@ Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plu
 ## Jenkins build process
 
 ## Application High Availability
-High availability can be achieved by creating more Swarm master and slave nodes. Docker Swarm schedules an container to one of the healthy slave hosts and exposes an port. Once the ELB spots the exposed port on the host, it start forwarding traffic to that host. Because of budget and time constraints we are currently only running one Swarm master and slave. The MySql database is also working in non HA mode.
+High availability can be achieved by creating more Swarm master and slave nodes. Docker Swarm schedules an container to one of the healthy slave hosts and exposes an port. Once the ELB detects the exposed port on the host, it start forwarding traffic to that host. Because of budget and time constraints we are currently only running one Swarm master and slave. The MySql database is also working in non HA mode.
 
 ## Future improvement ideas that can be done to improve existing solution
 * Database and application HA by implementing database replication and more Docker hosts.
