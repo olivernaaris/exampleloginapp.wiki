@@ -6,5 +6,5 @@ The solution utilizes Docker for application packaging and runtime. Jenkins is r
 ## Network Topology diagram
 ![](https://www.lucidchart.com/publicSegments/view/d73b888b-ed9e-4387-b0b7-f6376b2c6a2d/image.png)
 
-Application Git Repo: https://github.com/olivernaaris/tutorials
+**Application Git Repo**: https://github.com/olivernaaris/tutorials
 It's a fork from https://github.com/eugenp/tutorials with a few of my own modifications.
