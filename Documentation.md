@@ -21,7 +21,7 @@ High availability can be achieved by creating more Swarm master and slave nodes.
 
 ## Future improvement ideas that can be done to improve existing solution
 * Database and application HA by implementing database replication and more Docker hosts.
-* AMI building pipeline via Packer, Chef and Jenkins
+* AMI and Docker base image building pipeline via Packer, Chef and Jenkins
 * Monitoring
 * High level orchestration with Terraform
 * Better Docker scheduler – Kubernetes
