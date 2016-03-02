@@ -9,7 +9,7 @@ The solution utilizes Docker for application packaging and runtime. Jenkins is r
 ## Infrastructure development and deployment
 Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plugin enables to use a command line tool to quickly bootstrap a few VM-s via the AWS API. Local infrastructure development should be handled via Test-Kitchen. Some middleware like MySql and Docker are installed via cookbooks, other middleware images like Consul, Swarm and Tomcat are from DockerHub.
 
-Knife-ec2 examples: https://github.com/olivernaaris/exampleloginapp/blob/master/commands
+**Knife-ec2 examples**: https://github.com/olivernaaris/exampleloginapp/blob/master/commands
 
 **Application Git Repo**: https://github.com/olivernaaris/tutorials
 It's a fork from https://github.com/eugenp/tutorials with a few of my own modifications.
