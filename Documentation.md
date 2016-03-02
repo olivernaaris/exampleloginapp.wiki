@@ -12,6 +12,9 @@ Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plu
 **Knife-ec2 examples**: https://github.com/olivernaaris/exampleloginapp/blob/master/commands
 
 ## Jenkins build process
+Jenkins fetches the application code from Github and runs Maven in the project workspace to build and package the application in a war file. The Bash script runs shell commands to run the Dockerfile build and deploy the new image via docker-compose.
+
+![](http://s9.postimg.org/81m0sjmkf/Jenkins_mvn_bash.png)
 
 ## Application High Availability
 High availability can be achieved by creating more Swarm master and slave nodes. Docker Swarm schedules an container to one of the healthy slave hosts and exposes an port. Once the ELB detects the exposed port on the host, it start forwarding traffic to that host. Because of budget and time constraints we are currently only running one Swarm master and slave. The MySql database is also working in non HA mode.
