@@ -9,18 +9,7 @@ The solution utilizes Docker for application packaging and runtime. Jenkins is r
 ## Infrastructure development and deployment
 Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plugin enables to use a command line tool to quickly bootstrap a few VM-s via the AWS API. Local infrastructure development should be handled via Test-Kitchen. Some middleware like MySql and Docker are installed via cookbooks, other middleware images like Consul, Swarm and Tomcat are from DockerHub.
 
-Knife-ec2 example:
-`knife ec2 server create -N consul -x ec2-user -g sg-b2338ad7 -I ami-e1398992 -s subnet-c613fda2  -r 'role[consul]' --identity-file ../ssh-key
-
-
-knife ec2 server create -N swarm_master1 -x ec2-user -g sg-b2338ad7 -I ami-e1398992 -s subnet-c613fda2  -r 'role[swarm_master]' --identity-file ../ssh-key
-
-knife ec2 server create -N swarm_master2 -x ec2-user -g sg-b2338ad7 -I ami-e1398992 -s subnet-c613fda2  -r 'role[swarm_master]' --identity-file ../ssh-key
-
-knife ec2 server create -N swarm_slave1 -x ec2-user -g sg-b2338ad7 -I ami-e1398992 -s subnet-c613fda2  -r 'role[swarm_slave]' --identity-file ../ssh-key
-
-knife ec2 server create -N swarm_slave2 -x ec2-user -g sg-b2338ad7 -I ami-e1398992 -s subnet-c613fda2  -r 'role[swarm_slave]' --identity-file ../ssh-key
-`
+Knife-ec2 examples: https://github.com/olivernaaris/exampleloginapp/blob/master/commands
 
 **Application Git Repo**: https://github.com/olivernaaris/tutorials
 It's a fork from https://github.com/eugenp/tutorials with a few of my own modifications.
