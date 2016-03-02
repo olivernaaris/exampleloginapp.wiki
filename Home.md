@@ -6,5 +6,8 @@ The solution utilizes Docker for application packaging and runtime. Jenkins is r
 ## Network Topology diagram
 ![](https://www.lucidchart.com/publicSegments/view/d73b888b-ed9e-4387-b0b7-f6376b2c6a2d/image.png)
 
+## Infrastructure development and deployment
+Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plugin enables to use a command line tool to quickly bootstrap a few VM-s via the AWS API. Local infrastructure development should be handled via Test-Kitchen.
+
 **Application Git Repo**: https://github.com/olivernaaris/tutorials
 It's a fork from https://github.com/eugenp/tutorials with a few of my own modifications.
