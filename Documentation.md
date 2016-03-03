@@ -4,7 +4,7 @@
 The solution utilizes Docker for application packaging and runtime. Jenkins is responsible of building and packaging the Java application into an Docker container via Maven and Bash. After packaging, Jenkins pushes the finished application container to Docker Hub and triggers docker-compose so that the container gets pulled and executed on the Swarm cluster. All external application bound traffic is handled through the Elastic Load Balancer and outbound traffic from the private subnets via the NAT gateway. User account verification e-mail relaying is handled through Sendgrid. The application data store is a regular MySql database running as standalone. 
 
 ## Network topology diagram
-![](https://www.lucidchart.com/publicSegments/view/d73b888b-ed9e-4387-b0b7-f6376b2c6a2d/image.png)
+![](https://www.lucidchart.com/publicSegments/view/946da187-8c1e-4784-946b-7674cd7269be/image.png)
 
 ## Infrastructure development and deployment
 Infrastructure on AWS is deployed via Chef, using the knife-ec2 plugin. This plugin enables to use a command line tool to quickly bootstrap a few VM-s via the AWS API. Local infrastructure development should be handled via Test-Kitchen. Some middleware like MySql and Docker are installed via cookbooks, other middleware images like Consul, Swarm and Tomcat are from DockerHub.
