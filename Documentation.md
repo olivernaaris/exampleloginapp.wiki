@@ -3,7 +3,7 @@
 ## Overall solution description
 The solution utilizes Docker for application packaging and runtime. Jenkins is responsible of building and packaging the Java application into an Docker container via Maven and Bash. After packaging, Jenkins pushes the finished application container to Docker Hub and triggers docker-compose so that the container gets pulled and executed on the Swarm cluster. All external application bound traffic is handled through the Elastic Load Balancer and outbound traffic from the private subnets via the NAT gateway. User account verification e-mail relaying is handled through Sendgrid. The application data store is a regular MySql database running as standalone. 
 
-## Network Topology diagram
+## Network topology diagram
 ![](https://www.lucidchart.com/publicSegments/view/d73b888b-ed9e-4387-b0b7-f6376b2c6a2d/image.png)
 
 ## Infrastructure development and deployment
@@ -16,7 +16,7 @@ Jenkins fetches the application code from Github and runs Maven in the project w
 
 ![](http://s9.postimg.org/81m0sjmkf/Jenkins_mvn_bash.png)
 
-## Application High Availability
+## Application high availability
 High availability can be achieved by creating more Swarm master and slave nodes. Docker Swarm schedules an container to one of the healthy slave hosts and exposes an port. Once the ELB detects the exposed port on the host, it start forwarding traffic to that host. Because of budget and time constraints we are currently only running one Swarm master and slave. The MySql database is also working in non HA mode.
 
 ## Future improvement ideas that can be done to improve existing solution
